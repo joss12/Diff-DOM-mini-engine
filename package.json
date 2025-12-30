@@ -1,0 +1,23 @@
+{
+  "name": "diff-dom",
+  "version": "1.0.0",
+  "description": "",
+  "directories": {
+    "test": "test"
+  },
+  "scripts": {
+    "start": "parcel index.html",
+    "test": "node test/diff.test.js"
+  },
+  "keywords": [
+    "virtual-dom",
+    "diffing",
+    "js-engine"
+  ],
+  "author": "Eddy Joss Axel Mouity Etavenot",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "parcel": "^2.16.3"
+  }
+}
