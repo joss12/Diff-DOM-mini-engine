@@ -8,7 +8,8 @@
   },
   "scripts": {
     "start": "parcel index.html",
-    "test": "node test/diff.test.js"
+    "test": "node test/diff.test.js",
+    "build": "parcel build index.html --dist-dir docs"
   },
   "keywords": [
     "virtual-dom",
