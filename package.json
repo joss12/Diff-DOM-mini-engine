@@ -1,7 +1,8 @@
 {
   "name": "diff-dom",
   "version": "1.0.0",
-  "description": "",
+  "description": "A minimal DOM diffing engine built from scratch",
+  "homepage": "https://joss12.github.io/dom-diff-engine",
   "directories": {
     "test": "test"
   },
